@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>J Brown Foundation — Kenya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#F7F5F0',
+            sand: '#EFECE4',
+            charcoal: '#1A1A18',
+            stone: '#5E5B52',
+            clay: '#B35C44',
+            sage: '#2F4538',
+            hairline: '#DED8CE'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"DM Sans"', 'system-ui', 'sans-serif']
+          },
+          letterSpacing: {
+            editorial: '0.16em'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #F7F5F0;
+      color: #1A1A18;
+      font-family: 'DM Sans', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page-view {
+      display: none;
+    }
+    .page-view.active {
+      display: block;
+      animation: fadeIn 0.35s ease;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .nav-link.active {
+      color: #B35C44;
+    }
+  </style>
+</head>
+<body class="bg-alabaster text-charcoal min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-alabaster/95 backdrop-blur border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+      <button type="button" data-page="home" class="text-left group cursor-pointer focus:outline-none">
+        <span class="font-serif text-2xl font-semibold tracking-tight text-charcoal block leading-none">J Brown Foundation</span>
+        <span class="text-[10px] uppercase tracking-editorial text-stone mt-1 block">Kenya · Dignity &amp; Sustainability</span>
+      </button>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8 text-xs uppercase tracking-editorial font-medium text-stone">
+        <button type="button" data-page="home" class="nav-link active hover:text-charcoal transition-colors cursor-pointer">Home</button>
+        <button type="button" data-page="who-we-are" class="nav-link hover:text-charcoal transition-colors cursor-pointer">Who We Are</button>
+        <button type="button" data-page="mission-focus" class="nav-link hover:text-charcoal transition-colors cursor-pointer">Mission &amp; Focus</button>
+        <button type="button" data-page="partner-donate" class="nav-link hover:text-charcoal transition-colors cursor-pointer">Partner / Donate</button>
+        <button type="button" data-page="gallery" class="nav-link hover:text-charcoal transition-colors cursor-pointer">Gallery</button>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button type="button" id="mobile-menu-btn" aria-label="Open menu" class="md:hidden p-2 text-charcoal hover:text-clay cursor-pointer">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-hairline bg-alabaster px-6 py-5">
+      <div class="flex flex-col gap-4 text-xs uppercase tracking-editorial font-medium text-stone">
+        <button type="button" data-page="home" class="nav-link text-left py-1 hover:text-charcoal cursor-pointer">Home</button>
+        <button type="button" data-page="who-we-are" class="nav-link text-left py-1 hover:text-charcoal cursor-pointer">Who We Are</button>
+        <button type="button" data-page="mission-focus" class="nav-link text-left py-1 hover:text-charcoal cursor-pointer">Mission &amp; Focus</button>
+        <button type="button" data-page="partner-donate" class="nav-link text-left py-1 hover:text-charcoal cursor-pointer">Partner / Donate</button>
+        <button type="button" data-page="gallery" class="nav-link text-left py-1 hover:text-charcoal cursor-pointer">Gallery</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- ==================== PAGE 1: HOME ==================== -->
+    <section id="page-home" class="page-view active">
+      <!-- Hero -->
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-14 lg:py-24 grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div class="lg:col-span-6 space-y-7">
+          <p class="text-[11px] uppercase tracking-editorial text-clay font-medium">Community-Driven · Kenya</p>
+          <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl leading-[1.03] font-medium text-charcoal">
+            Dignity, nourishment &amp; lasting resilience across Kenya.
+          </h1>
+          <p class="text-base sm:text-lg text-stone leading-relaxed max-w-xl">
+            J Brown Foundation is a community-driven charitable organisation committed to improving food security, promoting sustainability, and empowering vulnerable communities to build self-sufficient futures.
+          </p>
+          <div class="flex flex-wrap gap-4 pt-2">
+            <button type="button" data-page="mission-focus" class="px-7 py-3.5 rounded-full bg-sage text-alabaster text-xs uppercase tracking-editorial font-medium hover:bg-charcoal transition-colors cursor-pointer">
+              Explore Our Mission
+            </button>
+            <button type="button" data-page="partner-donate" class="px-7 py-3.5 rounded-full border border-charcoal text-charcoal text-xs uppercase tracking-editorial font-medium hover:bg-charcoal hover:text-alabaster transition-colors cursor-pointer">
+              Partner With Us
+            </button>
+          </div>
+        </div>
+        <div class="lg:col-span-6">
+          <div class="rounded-3xl overflow-hidden bg-sand border border-hairline aspect-[4/3] shadow-sm">
+            <img
+              src="https://bigboyeueuu.github.io/jbrown-assets/IMG_4697.JPG"
+              alt="J Brown Foundation volunteers and children together in Kenya"
+              class="w-full h-full object-cover object-top"
+              onerror="this.onerror=null; this.src='https://placehold.co/1200x900/EFECE4/2F4538?text=J+Brown+Foundation';"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Brief Introduction -->
+      <div class="bg-sand border-y border-hairline py-16 lg:py-20">
+        <div class="max-w-5xl mx-auto px-6 lg:px-10 text-center space-y-6">
+          <p class="text-[11px] uppercase tracking-editorial text-stone">Investing in people, strengthening communities.</p>
+          <h2 class="font-serif text-4xl sm:text-5xl font-medium leading-tight text-charcoal">
+            More than immediate relief.
+          </h2>
+          <p class="text-stone text-base sm:text-lg leading-relaxed max-w-3xl mx-auto">
+            Our foundation is built on the belief that everyone deserves access to food, essential resources, and opportunities that allow them to live with dignity and build a better future. By combining immediate food assistance with long-term sustainable agriculture, support for vital community institutions, and local business partnerships, we create lasting pathways toward self-sufficiency across Kenya.
+          </p>
+          <div class="pt-2">
+            <button type="button" data-page="who-we-are" class="text-xs uppercase tracking-editorial font-medium text-clay hover:text-charcoal transition-colors cursor-pointer">
+              Read Who We Are &rarr;
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Moments Strip -->
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-16 lg:py-24">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div>
+            <p class="text-[11px] uppercase tracking-editorial text-clay font-medium mb-2">In The Field</p>
+            <h2 class="font-serif text-4xl font-medium text-charcoal">Our work in action</h2>
+          </div>
+          <button type="button" data-page="gallery" class="text-xs uppercase tracking-editorial font-medium text-stone hover:text-charcoal transition-colors cursor-pointer self-start sm:self-auto">
+            View Full Gallery &rarr;
+          </button>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="group space-y-3">
+            <div class="rounded-2xl overflow-hidden bg-sand border border-hairline aspect-[4/3]">
+              <img
+                src="https://bigboyeueuu.github.io/jbrown-assets/IMG_4705.JPG"
+                alt="Food security and emergency relief distribution"
+                class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                onerror="this.onerror=null; this.src='https://placehold.co/800x600/EFECE4/2F4538?text=Food+Security';"
+              />
+            </div>
+            <span class="text-[11px] uppercase tracking-editorial text-stone block">01</span>
+            <h3 class="font-serif text-2xl font-medium text-charcoal">Food Security</h3>
+            <p class="text-sm text-stone leading-relaxed">Providing nutritious food supplies and emergency relief to vulnerable families, children’s homes, schools, and communities across Kenya.</p>
+          </div>
+
+          <div class="group space-y-3">
+            <div class="rounded-2xl overflow-hidden bg-sand border border-hairline aspect-[4/3]">
+              <img
+                src="https://bigboyeueuu.github.io/jbrown-assets/IMG_4683.JPG"
+                alt="Sustainability and community agriculture"
+                class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                onerror="this.onerror=null; this.src='https://placehold.co/800x600/EFECE4/2F4538?text=Sustainability';"
+              />
+            </div>
+            <span class="text-[11px] uppercase tracking-editorial text-stone block">02</span>
+            <h3 class="font-serif text-2xl font-medium text-charcoal">Sustainability</h3>
+            <p class="text-sm text-stone leading-relaxed">Supporting community farming, local agricultural enterprises, and long-term systems that promote food independence and resilience.</p>
+          </div>
+
+          <div class="group space-y-3">
+            <div class="rounded-2xl overflow-hidden bg-sand border border-hairline aspect-[4/3]">
+              <img
+                src="https://bigboyeueuu.github.io/jbrown-assets/IMG_4699.JPG"
+                alt="Community empowerment and outreach"
+                class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                onerror="this.onerror=null; this.src='https://placehold.co/800x600/EFECE4/2F4538?text=Community';"
+              />
+            </div>
+            <span class="text-[11px] uppercase tracking-editorial text-stone block">03</span>
+            <h3 class="font-serif text-2xl font-medium text-charcoal">Community Empowerment</h3>
+            <p class="text-sm text-stone leading-relaxed">Equipping individuals, local businesses, and care institutions with resources, opportunities, and dignity-centered support.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Values Preview -->
+      <div class="bg-sage text-alabaster py-16 lg:py-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+            <div>
+              <p class="text-[11px] uppercase tracking-editorial text-alabaster/70 mb-2">Guided By Purpose</p>
+              <h2 class="font-serif text-4xl font-medium">Five core values</h2>
+            </div>
+            <button type="button" data-page="who-we-are" class="text-xs uppercase tracking-editorial text-alabaster/80 hover:text-alabaster transition-colors cursor-pointer self-start sm:self-auto">
+              Learn More &rarr;
+            </button>
+          </div>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-6 border-t border-alabaster/20 pt-8">
+            <div><h3 class="font-serif text-2xl mb-1">Compassion</h3><p class="text-xs text-alabaster/75 leading-relaxed">Empathy, kindness, respect, and dignity in everything we do.</p></div>
+            <div><h3 class="font-serif text-2xl mb-1">Sustainability</h3><p class="text-xs text-alabaster/75 leading-relaxed">Long-term solutions addressing root challenges.</p></div>
+            <div><h3 class="font-serif text-2xl mb-1">Empowerment</h3><p class="text-xs text-alabaster/75 leading-relaxed">Resources and opportunities for lasting independence.</p></div>
+            <div><h3 class="font-serif text-2xl mb-1">Transparency</h3><p class="text-xs text-alabaster/75 leading-relaxed">Responsible stewardship and accountability to all.</p></div>
+            <div><h3 class="font-serif text-2xl mb-1">Community</h3><p class="text-xs text-alabaster/75 leading-relaxed">Collective effort and meaningful collaboration.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 2: WHO WE ARE ==================== -->
+    <section id="page-who-we-are" class="page-view">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-14 lg:py-20 space-y-16">
+        <div class="max-w-3xl space-y-4">
+          <p class="text-[11px] uppercase tracking-editorial text-clay font-medium">02 · Introduction</p>
+          <h1 class="font-serif text-5xl sm:text-6xl font-medium text-charcoal leading-tight">Who We Are</h1>
+          <p class="text-lg text-stone leading-relaxed">
+            J Brown Foundation is a community driven charitable organisation committed to improving food security, promoting sustainability and empowering vulnerable communities across Kenya.
+          </p>
+        </div>
+
+        <div class="rounded-3xl overflow-hidden bg-sand border border-hairline aspect-[16/9] max-h-[540px] w-full">
+          <img
+            src="https://bigboyeueuu.github.io/jbrown-assets/IMG_4698.JPG"
+            alt="J Brown Foundation volunteers engaging with children indoors"
+            class="w-full h-full object-cover object-top"
+            onerror="this.onerror=null; this.src='https://placehold.co/1600x900/EFECE4/2F4538?text=Who+We+Are';"
+          />
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-12">
+          <div class="lg:col-span-7 space-y-6 text-stone leading-relaxed text-base sm:text-lg">
+            <p>
+              Our foundation is built on the belief that everyone deserves access to food, essential resources and opportunities that allow them to live with dignity and build a better future.
+            </p>
+            <p>
+              Our primary focus is addressing food insecurity through both immediate food relief and long term sustainable solutions. However, we believe that creating lasting change requires more than simply providing assistance. It means empowering individuals and communities with the resources, opportunities, knowledge and support they need to improve their circumstances, strengthen their livelihoods and become more self sufficient.
+            </p>
+            <p>
+              We also recognise the importance of supporting the facilities and institutions that serve vulnerable members of society. This includes children’s homes, schools, community centres, hospitals and other facilities that provide essential services to those in need. By supplying these institutions with necessary resources and supporting their ongoing needs, we aim to strengthen the important work they do within their communities.
+            </p>
+            <p>
+              Through partnerships with local businesses, farmers, organisations and community members, we want to create initiatives that address immediate needs while contributing to sustainable development and long term community growth.
+            </p>
+            <p class="text-charcoal font-medium">
+              Ultimately, J Brown Foundation aims to create meaningful and lasting change by investing in people, strengthening communities and helping establish a future where individuals have the resources and opportunities to thrive.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="bg-sand border border-hairline rounded-3xl p-8 space-y-6">
+              <p class="text-[11px] uppercase tracking-editorial text-clay font-medium">Our Foundation</p>
+              <h2 class="font-serif text-3xl font-medium text-charcoal">Five Core Values</h2>
+              <div class="space-y-5 divide-y divide-hairline">
+                <div class="pt-0">
+                  <h3 class="font-serif text-xl font-semibold text-charcoal mb-1">Compassion</h3>
+                  <p class="text-sm text-stone leading-relaxed">Approaching every individual and community with empathy, kindness and respect, recognising the importance of dignity in everything we do.</p>
+                </div>
+                <div class="pt-4">
+                  <h3 class="font-serif text-xl font-semibold text-charcoal mb-1">Sustainability</h3>
+                  <p class="text-sm text-stone leading-relaxed">Prioritising long-term solutions that address the underlying challenges facing communities rather than relying exclusively on temporary assistance.</p>
+                </div>
+                <div class="pt-4">
+                  <h3 class="font-serif text-xl font-semibold text-charcoal mb-1">Empowerment</h3>
+                  <p class="text-sm text-stone leading-relaxed">Giving people access to resources, opportunities and support that enable them to improve their circumstances and become more independent.</p>
+                </div>
+                <div class="pt-4">
+                  <h3 class="font-serif text-xl font-semibold text-charcoal mb-1">Transparency</h3>
+                  <p class="text-sm text-stone leading-relaxed">Ensuring that donations, resources and contributions are managed responsibly, with accountability to our supporters and the communities we serve.</p>
+                </div>
+                <div class="pt-4">
+                  <h3 class="font-serif text-xl font-semibold text-charcoal mb-1">Community</h3>
+                  <p class="text-sm text-stone leading-relaxed">Building meaningful relationships, encouraging collaboration and recognising that lasting change requires collective effort.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 3: MISSION, VISION & FOCUS ==================== -->
+    <section id="page-mission-focus" class="page-view">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-14 lg:py-20 space-y-20">
+        <!-- Header -->
+        <div class="max-w-3xl space-y-4">
+          <p class="text-[11px] uppercase tracking-editorial text-clay font-medium">03 · Purpose &amp; Strategy</p>
+          <h1 class="font-serif text-5xl sm:text-6xl font-medium text-charcoal leading-tight">Mission, Vision &amp; Areas of Focus</h1>
+        </div>
+
+        <!-- Vision & Mission Grid -->
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-sand border border-hairline rounded-3xl p-8 lg:p-10 space-y-5">
+            <p class="text-[11px] uppercase tracking-editorial text-clay font-medium">Our Vision</p>
+            <p class="font-serif text-3xl leading-snug text-charcoal">
+              A future where every community has access to reliable and sustainable food sources, essential resources and opportunities that enable individuals and families to live with dignity, achieve independence and build better lives.
+            </p>
+            <p class="text-sm sm:text-base text-stone leading-relaxed">
+              We envision communities that are not only supported during times of need but are also equipped and empowered to create sustainable futures for themselves.
+            </p>
+          </div>
+
+          <div class="bg-alabaster border border-hairline rounded-3xl p-8 lg:p-10 space-y-5">
+            <p class="text-[11px] uppercase tracking-editorial text-sage font-medium">Our Mission</p>
+            <p class="text-base text-charcoal leading-relaxed font-medium">
+              To improve food security and promote sustainable community development across Kenya by providing essential support, investing in community-led initiatives, empowering individuals and creating opportunities that enable long-term self-sufficiency.
+            </p>
+            <p class="text-xs uppercase tracking-editorial text-stone pt-2">We aim to achieve this through:</p>
+            <ul class="space-y-2.5 text-sm text-stone">
+              <li class="flex gap-3"><span class="text-clay">&bull;</span><span>Providing food assistance to vulnerable families, children and communities.</span></li>
+              <li class="flex gap-3"><span class="text-clay">&bull;</span><span>Supporting sustainable agriculture and community food production.</span></li>
+              <li class="flex gap-3"><span class="text-clay">&bull;</span><span>Equipping communities with resources, knowledge and opportunities to improve their livelihoods.</span></li>
+              <li class="flex gap-3"><span class="text-clay">&bull;</span><span>Supporting facilities and institutions that serve vulnerable populations through the provision of essential supplies and resources.</span></li>
+              <li class="flex gap-3"><span class="text-clay">&bull;</span><span>Promoting local businesses, farmers and community-led initiatives.</span></li>
+              <li class="flex gap-3"><span class="text-clay">&bull;</span><span>Building partnerships that create sustainable and measurable social impact.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Core Areas of Focus -->
+        <div class="space-y-8">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-hairline pb-6">
+            <div>
+              <p class="text-[11px] uppercase tracking-editorial text-clay font-medium mb-2">How We Create Change</p>
+              <h2 class="font-serif text-4xl sm:text-5xl font-medium text-charcoal">Our Core Areas of Focus</h2>
+            </div>
+            <button type="button" id="toggle-all-areas-btn" class="px-5 py-2.5 rounded-full border border-charcoal text-xs uppercase tracking-editorial font-medium text-charcoal hover:bg-charcoal hover:text-alabaster transition-colors cursor-pointer self-start sm:self-auto">
+              View All Areas
+            </button>
+          </div>
+
+          <!-- Split View Explorer -->
+          <div id="focus-split-view" class="grid lg:grid-cols-12 gap-8 items-start">
+            <div id="focus-tabs" class="lg:col-span-5 flex flex-col gap-2"></div>
+            <div id="focus-detail" class="lg:col-span-7 bg-sand border border-hairline rounded-3xl overflow-hidden"></div>
+          </div>
+
+          <!-- View All Stack -->
+          <div id="focus-all-view" class="hidden space-y-8"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 4: PARTNER / DONATE ==================== -->
+    <section id="page-partner-donate" class="page-view">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-14 lg:py-20 space-y-16">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-6 space-y-5">
+            <p class="text-[11px] uppercase tracking-editorial text-clay font-medium">04 · Get Involved</p>
+            <h1 class="font-serif text-5xl sm:text-6xl font-medium text-charcoal leading-tight">Partner or Donate</h1>
+            <p class="text-base sm:text-lg text-stone leading-relaxed">
+              Collaboration is essential to creating greater and more sustainable impact. Whether you are an individual supporter, local farmer, SME, corporate organisation, or fellow charitable group, we invite you to build lasting change with us across Kenya.
+            </p>
+          </div>
+          <div class="lg:col-span-6">
+            <div class="rounded-3xl overflow-hidden bg-sand border border-hairline aspect-[4/3]">
+              <img
+                src="https://bigboyeueuu.github.io/jbrown-assets/IMG_4699.JPG"
+                alt="J Brown Foundation volunteers with children outdoors"
+                class="w-full h-full object-cover object-top"
+                onerror="this.onerror=null; this.src='https://placehold.co/1000x750/EFECE4/2F4538?text=Partner+With+Us';"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Impact Tiers -->
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-sand border border-hairline rounded-3xl p-8 space-y-4">
+            <p class="text-[11px] uppercase tracking-editorial text-clay font-medium">Tier 01 · Relief</p>
+            <h3 class="font-serif text-3xl font-medium text-charcoal">Nourish a Family</h3>
+            <p class="text-sm text-stone leading-relaxed">Support emergency food packs and nutritious supplies for vulnerable households and children experiencing food insecurity.</p>
+          </div>
+          <div class="bg-sand border border-hairline rounded-3xl p-8 space-y-4">
+            <p class="text-[11px] uppercase tracking-editorial text-sage font-medium">Tier 02 · Institutions</p>
+            <h3 class="font-serif text-3xl font-medium text-charcoal">Equip a Care Facility</h3>
+            <p class="text-sm text-stone leading-relaxed">Provide schools, children’s homes, and community centres with food, educational materials, clothing, and hygiene essentials.</p>
+          </div>
+          <div class="bg-sand border border-hairline rounded-3xl p-8 space-y-4">
+            <p class="text-[11px] uppercase tracking-editorial text-charcoal font-medium">Tier 03 · Sustainability</p>
+            <h3 class="font-serif text-3xl font-medium text-charcoal">Fund Community Farming</h3>
+            <p class="text-sm text-stone leading-relaxed">Co-invest in agricultural supplies, local farmer partnerships, and sustainable food-production initiatives for long-term resilience.</p>
+          </div>
+        </div>
+
+        <!-- Inquiry Form -->
+        <div class="bg-alabaster border border-hairline rounded-3xl p-8 lg:p-12 max-w-3xl mx-auto">
+          <div id="partner-form-wrap">
+            <div class="mb-8 space-y-2">
+              <p class="text-[11px] uppercase tracking-editorial text-clay font-medium">Reach Out</p>
+              <h2 class="font-serif text-4xl font-medium text-charcoal">Start a conversation</h2>
+              <p class="text-sm text-stone">Tell us how you would like to donate, volunteer, or partner with J Brown Foundation.</p>
+            </div>
+            <form id="partner-form" class="space-y-5">
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label class="block text-xs uppercase tracking-editorial text-stone mb-2">Full Name</label>
+                  <input type="text" required placeholder="Your name" class="w-full px-4 py-3 rounded-xl bg-sand border border-hairline text-charcoal text-sm focus:outline-none focus:border-sage" />
+                </div>
+                <div>
+                  <label class="block text-xs uppercase tracking-editorial text-stone mb-2">Email Address</label>
+                  <input type="email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl bg-sand border border-hairline text-charcoal text-sm focus:outline-none focus:border-sage" />
+                </div>
+              </div>
+              <div>
+                <label class="block text-xs uppercase tracking-editorial text-stone mb-2">How would you like to help?</label>
+                <select class="w-full px-4 py-3 rounded-xl bg-sand border border-hairline text-charcoal text-sm focus:outline-none focus:border-sage">
+                  <option>Financial Donation</option>
+                  <option>Corporate or SME Partnership</option>
+                  <option>Local Farmer / Supplier Collaboration</option>
+                  <option>In-Kind Supply Donation (Food / School / Hygiene)</option>
+                  <option>Volunteer or Community Initiative</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs uppercase tracking-editorial text-stone mb-2">Message</label>
+                <textarea rows="4" required placeholder="Share a bit about your interest or organisation..." class="w-full px-4 py-3 rounded-xl bg-sand border border-hairline text-charcoal text-sm focus:outline-none focus:border-sage"></textarea>
+              </div>
+              <button type="submit" class="px-8 py-3.5 rounded-full bg-sage text-alabaster text-xs uppercase tracking-editorial font-medium hover:bg-charcoal transition-colors cursor-pointer">
+                Send Inquiry
+              </button>
+            </form>
+          </div>
+
+          <div id="partner-success" class="hidden text-center py-8 space-y-4">
+            <div class="w-12 h-12 rounded-full bg-sage/15 text-sage flex items-center justify-center mx-auto">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+              </svg>
+            </div>
+            <h3 class="font-serif text-3xl font-medium text-charcoal">Thank you for reaching out</h3>
+            <p class="text-sm text-stone max-w-md mx-auto">We have received your partnership inquiry and will respond thoughtfully to explore how we can work together.</p>
+            <button type="button" id="partner-reset-btn" class="px-6 py-2.5 rounded-full border border-charcoal text-xs uppercase tracking-editorial text-charcoal hover:bg-charcoal hover:text-alabaster transition-colors cursor-pointer">
+              Send Another Message
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 5: GALLERY ==================== -->
+    <section id="page-gallery" class="page-view">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-14 lg:py-20 space-y-12">
+        <div class="max-w-3xl space-y-4">
+          <p class="text-[11px] uppercase tracking-editorial text-clay font-medium">05 · Field Archive</p>
+          <h1 class="font-serif text-5xl sm:text-6xl font-medium text-charcoal leading-tight">Gallery</h1>
+          <p class="text-base sm:text-lg text-stone leading-relaxed">
+            Moments from our community food drives, agricultural projects, institutional support visits, and outreach across Kenya.
+          </p>
+        </div>
+
+        <!-- Filters -->
+        <div class="flex flex-wrap gap-3">
+          <button type="button" data-filter="All" class="gallery-filter-btn px-5 py-2 rounded-full text-xs uppercase tracking-editorial bg-sage text-alabaster border border-sage transition-colors cursor-pointer">All</button>
+          <button type="button" data-filter="Relief" class="gallery-filter-btn px-5 py-2 rounded-full text-xs uppercase tracking-editorial bg-sand text-stone border border-hairline hover:border-clay hover:text-charcoal transition-colors cursor-pointer">Relief</button>
+          <button type="button" data-filter="Agriculture" class="gallery-filter-btn px-5 py-2 rounded-full text-xs uppercase tracking-editorial bg-sand text-stone border border-hairline hover:border-clay hover:text-charcoal transition-colors cursor-pointer">Agriculture</button>
+          <button type="button" data-filter="Community" class="gallery-filter-btn px-5 py-2 rounded-full text-xs uppercase tracking-editorial bg-sand text-stone border border-hairline hover:border-clay hover:text-charcoal transition-colors cursor-pointer">Community</button>
+          <button type="button" data-filter="Institutions" class="gallery-filter-btn px-5 py-2 rounded-full text-xs uppercase tracking-editorial bg-sand text-stone border border-hairline hover:border-clay hover:text-charcoal transition-colors cursor-pointer">Institutions</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div id="gallery-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-8">
+    <div id="lightbox-backdrop" class="absolute inset-0 bg-charcoal/90 backdrop-blur-sm"></div>
+    <div class="relative z-10 max-w-5xl w-full flex flex-col items-center">
+      <div class="w-full flex items-center justify-between text-alabaster/80 mb-4 text-xs uppercase tracking-editorial">
+        <span id="lightbox-category">Category</span>
+        <span id="lightbox-counter">1 / 40</span>
+        <button type="button" id="lightbox-close" class="hover:text-alabaster cursor-pointer px-2 py-1">Close &times;</button>
+      </div>
+      <div class="relative w-full flex items-center justify-center">
+        <button type="button" id="lightbox-prev" aria-label="Previous image" class="absolute left-2 sm:left-4 z-20 w-10 h-10 rounded-full bg-charcoal/70 text-alabaster hover:bg-clay transition-colors flex items-center justify-center cursor-pointer">
+          &larr;
+        </button>
+        <img id="lightbox-img" src="" alt="" class="max-h-[72vh] w-auto max-w-full rounded-2xl object-contain shadow-2xl" />
+        <button type="button" id="lightbox-next" aria-label="Next image" class="absolute right-2 sm:right-4 z-20 w-10 h-10 rounded-full bg-charcoal/70 text-alabaster hover:bg-clay transition-colors flex items-center justify-center cursor-pointer">
+          &rarr;
+        </button>
+      </div>
+      <p id="lightbox-caption" class="text-alabaster text-center font-serif text-xl mt-4 max-w-2xl"></p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-charcoal text-alabaster/80 border-t border-hairline mt-auto">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-14 grid md:grid-cols-12 gap-10">
+      <div class="md:col-span-5 space-y-4">
+        <span class="font-serif text-3xl text-alabaster block">J Brown Foundation</span>
+        <p class="text-sm leading-relaxed text-alabaster/70 max-w-sm">
+          A community-driven charitable organisation committed to improving food security, promoting sustainability, and empowering vulnerable communities across Kenya.
+        </p>
+      </div>
+      <div class="md:col-span-3 space-y-3">
+        <p class="text-[11px] uppercase tracking-editorial text-alabaster/50">Navigation</p>
+        <div class="flex flex-col gap-2 text-sm">
+          <button type="button" data-page="home" class="text-left hover:text-alabaster transition-colors cursor-pointer">Home</button>
+          <button type="button" data-page="who-we-are" class="text-left hover:text-alabaster transition-colors cursor-pointer">Who We Are</button>
+          <button type="button" data-page="mission-focus" class="text-left hover:text-alabaster transition-colors cursor-pointer">Mission &amp; Focus</button>
+          <button type="button" data-page="partner-donate" class="text-left hover:text-alabaster transition-colors cursor-pointer">Partner / Donate</button>
+          <button type="button" data-page="gallery" class="text-left hover:text-alabaster transition-colors cursor-pointer">Gallery</button>
+        </div>
+      </div>
+      <div class="md:col-span-4 space-y-3">
+        <p class="text-[11px] uppercase tracking-editorial text-alabaster/50">Stay Updated</p>
+        <form id="newsletter-form" class="flex gap-2">
+          <input type="email" required placeholder="Your email address" class="flex-1 px-4 py-2.5 rounded-full bg-alabaster/10 border border-alabaster/20 text-alabaster text-sm placeholder:text-alabaster/40 focus:outline-none focus:border-clay" />
+          <button type="submit" class="px-5 py-2.5 rounded-full bg-clay text-alabaster text-xs uppercase tracking-editorial font-medium hover:bg-alabaster hover:text-charcoal transition-colors cursor-pointer">
+            Join
+          </button>
+        </form>
+        <p id="newsletter-msg" class="hidden text-xs text-alabaster/80">Thank you for subscribing to updates from J Brown Foundation.</p>
+      </div>
+    </div>
+    <div class="border-t border-alabaster/10 py-5 px-6 lg:px-10 text-center text-xs text-alabaster/45">
+      &copy; 2026 J Brown Foundation · Kenya. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const GITHUB_BASE = 'https://bigboyeueuu.github.io/jbrown-assets/';
+
+      // ---------------- 1. PAGE NAVIGATION ----------------
+      const mobileMenu = document.getElementById('mobile-menu');
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+
+      function navigateTo(pageId) {
+        const target = document.getElementById(`page-${pageId}`);
+        if (!target) return;
+
+        document.querySelectorAll('.page-view').forEach((view) => {
+          view.classList.remove('active');
+        });
+        target.classList.add('active');
+
+        document.querySelectorAll('.nav-link').forEach((link) => {
+          link.classList.toggle('active', link.getAttribute('data-page') === pageId);
+        });
+
+        if (mobileMenu) mobileMenu.classList.add('hidden');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      document.addEventListener('click', (e) => {
+        const trigger = e.target.closest('[data-page]');
+        if (!trigger) return;
+        e.preventDefault();
+        navigateTo(trigger.getAttribute('data-page'));
+      });
+
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+      }
+
+      // ---------------- 2. CORE AREAS OF FOCUS ----------------
+      const focusAreas = [
+        {
+          code: 'A',
+          title: 'Food Security & Emergency Relief',
+          img: GITHUB_BASE + 'IMG_4705.JPG',
+          lead: 'Food security is at the heart of everything we do.',
+          paragraphs: [
+            'We aim to support vulnerable families, children and communities experiencing food insecurity through food donations, distribution initiatives and emergency assistance.',
+            'Our focus is not limited to responding to immediate hunger. We also want to address the underlying challenges that prevent communities from having consistent access to food.'
+          ],
+          listHeading: 'Our initiatives aim to:',
+          bullets: [
+            'Provide food supplies to vulnerable households and communities.',
+            'Support children’s homes, schools and other institutions experiencing food shortages.',
+            'Organise food drives and community distribution programmes.',
+            'Respond to identified food-related needs.',
+            'Develop initiatives that improve long-term access to nutritious food.'
+          ]
+        },
+        {
+          code: 'B',
+          title: 'Sustainability & Agriculture',
+          img: GITHUB_BASE + 'IMG_4683.JPG',
+          lead: 'We believe that sustainable food security requires long-term solutions.',
+          paragraphs: [
+            'Rather than relying solely on food donations, we want to support initiatives that enable communities to produce, access and maintain their own food sources.',
+            'Our goal is to help establish systems that allow communities to become more resilient, reduce their reliance on emergency assistance and maintain consistent access to food.'
+          ],
+          listHeading: 'This includes exploring and supporting:',
+          bullets: [
+            'Community farming and agricultural projects.',
+            'Sustainable food production.',
+            'Provision of agricultural resources and supplies.',
+            'Support for local farmers and agricultural enterprises.',
+            'Community initiatives that promote food independence.',
+            'Projects that create opportunities for sustainable income generation.'
+          ]
+        },
+        {
+          code: 'C',
+          title: 'Community Empowerment & Development',
+          img: GITHUB_BASE + 'IMG_4698.JPG',
+          lead: 'We believe that meaningful development comes from empowering people rather than simply providing temporary assistance.',
+          paragraphs: [
+            'Our aim is to give individuals and communities access to the resources, opportunities and support they need to improve their living conditions, develop their capabilities and create better futures.',
+            'We want our work to create opportunities for people to improve their own circumstances and contribute positively to the development of their communities.'
+          ],
+          listHeading: 'This may include:',
+          bullets: [
+            'Providing resources and essential supplies to support community development.',
+            'Supporting skills development and educational opportunities.',
+            'Encouraging entrepreneurship and small business development.',
+            'Supporting community-led projects and initiatives.',
+            'Creating opportunities for individuals to improve their livelihoods.',
+            'Promoting independence, resilience and long-term economic empowerment.'
+          ]
+        },
+        {
+          code: 'D',
+          title: 'Supporting Community Facilities & Institutions',
+          img: GITHUB_BASE + 'IMG_4701.JPG',
+          lead: 'An important part of our work is supporting the facilities and institutions that provide essential services to vulnerable members of society.',
+          paragraphs: [
+            'Many children’s homes, schools, community centres and other care facilities operate with limited resources despite serving individuals who depend on them. We aim to support these institutions by identifying their needs and supplying essential items and resources that improve their ability to serve their communities.',
+            'We also want to encourage ongoing relationships with the facilities we support, allowing us to understand their changing needs and explore sustainable ways of assisting them. Our approach is centred on dignity, respect and understanding that meaningful support goes beyond a one-off donation.'
+          ],
+          listHeading: 'This may include:',
+          bullets: [
+            'Food and nutritional supplies.',
+            'Educational materials and school necessities.',
+            'Clothing, hygiene products and household essentials.',
+            'Agricultural supplies and resources for facilities with farming activities.',
+            'Other essential items identified by the institutions themselves.'
+          ]
+        },
+        {
+          code: 'E',
+          title: 'Local Business Support & Partnerships',
+          img: GITHUB_BASE + 'IMG_4709.JPG',
+          lead: 'We recognise that sustainable community development also involves strengthening the local economy.',
+          paragraphs: [
+            'Where possible, we aim to source products, food supplies and essential resources from local farmers, small businesses and community-based enterprises. By doing so, we can support vulnerable communities while also creating opportunities for local businesses to grow and contribute to wider community development.',
+            'We believe collaboration is essential to creating a greater and more sustainable impact.'
+          ],
+          listHeading: 'We want to establish partnerships with:',
+          bullets: [
+            'Local farmers and agricultural businesses.',
+            'Small and medium-sized enterprises.',
+            'Corporate organisations.',
+            'Educational institutions and children’s homes.',
+            'Other charitable organisations and community groups.'
+          ]
+        }
+      ];
+
+      let activeAreaIdx = 0;
+      let showingAllAreas = false;
+
+      const focusTabs = document.getElementById('focus-tabs');
+      const focusDetail = document.getElementById('focus-detail');
+      const focusSplitView = document.getElementById('focus-split-view');
+      const focusAllView = document.getElementById('focus-all-view');
+      const toggleAllAreasBtn = document.getElementById('toggle-all-areas-btn');
+
+      function renderAreaCard(area) {
+        return `
+          <div class="bg-sand border border-hairline rounded-3xl overflow-hidden">
+            <div class="aspect-[16/9] max-h-[340px] w-full overflow-hidden bg-alabaster">
+              <img src="${area.img}" alt="${area.title}" class="w-full h-full object-cover object-top"
+                onerror="this.onerror=null; this.src='https://placehold.co/1000x560/EFECE4/2F4538?text=${encodeURIComponent(area.title)}';" />
+            </div>
+            <div class="p-7 sm:p-9 space-y-4">
+              <span class="text-[11px] uppercase tracking-editorial text-clay font-medium">Area ${area.code}</span>
+              <h3 class="font-serif text-3xl sm:text-4xl font-medium text-charcoal">${area.title}</h3>
+              <p class="text-base text-charcoal font-medium leading-relaxed">${area.lead}</p>
+              ${area.paragraphs.map((p) => `<p class="text-sm text-stone leading-relaxed">${p}</p>`).join('')}
+              <p class="text-xs uppercase tracking-editorial text-stone pt-2">${area.listHeading}</p>
+              <ul class="space-y-2 text-sm text-stone">
+                ${area.bullets.map((b) => `<li class="flex gap-3"><span class="text-clay">&bull;</span><span>${b}</span></li>`).join('')}
+              </ul>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderFocusExplorer() {
+        if (!focusTabs || !focusDetail) return;
+        focusTabs.innerHTML = focusAreas.map((area, idx) => {
+          const active = idx === activeAreaIdx;
+          return `
+            <button type="button" data-area-idx="${idx}"
+              class="text-left p-5 rounded-2xl border transition-all cursor-pointer ${
+                active
+                  ? 'bg-sage text-alabaster border-sage'
+                  : 'bg-alabaster text-charcoal border-hairline hover:border-clay'
+              }">
+              <span class="text-[10px] uppercase tracking-editorial block mb-1 ${active ? 'text-alabaster/70' : 'text-clay'}">Area ${area.code}</span>
+              <span class="font-serif text-2xl font-medium block">${area.title}</span>
+            </button>
+          `;
+        }).join('');
+
+        focusDetail.innerHTML = renderAreaCard(focusAreas[activeAreaIdx]);
+
+        focusTabs.querySelectorAll('[data-area-idx]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeAreaIdx = Number(btn.getAttribute('data-area-idx'));
+            renderFocusExplorer();
+          });
+        });
+      }
+
+      if (focusAllView) {
+        focusAllView.innerHTML = focusAreas.map(renderAreaCard).join('');
+      }
+
+      if (toggleAllAreasBtn) {
+        toggleAllAreasBtn.addEventListener('click', () => {
+          showingAllAreas = !showingAllAreas;
+          focusSplitView.classList.toggle('hidden', showingAllAreas);
+          focusAllView.classList.toggle('hidden', !showingAllAreas);
+          toggleAllAreasBtn.textContent = showingAllAreas ? 'Back to Interactive View' : 'View All Areas';
+        });
+      }
+
+      renderFocusExplorer();
+
+      // ---------------- 3. PARTNER & NEWSLETTER FORMS ----------------
+      const partnerForm = document.getElementById('partner-form');
+      const partnerFormWrap = document.getElementById('partner-form-wrap');
+      const partnerSuccess = document.getElementById('partner-success');
+      const partnerResetBtn = document.getElementById('partner-reset-btn');
+
+      if (partnerForm) {
+        partnerForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          partnerFormWrap.classList.add('hidden');
+          partnerSuccess.classList.remove('hidden');
+        });
+      }
+
+      if (partnerResetBtn) {
+        partnerResetBtn.addEventListener('click', () => {
+          partnerForm.reset();
+          partnerSuccess.classList.add('hidden');
+          partnerFormWrap.classList.remove('hidden');
+        });
+      }
+
+      const newsletterForm = document.getElementById('newsletter-form');
+      const newsletterMsg = document.getElementById('newsletter-msg');
+      if (newsletterForm) {
+        newsletterForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          newsletterForm.reset();
+          newsletterMsg.classList.remove('hidden');
+        });
+      }
+
+      // ---------------- 4. GALLERY & LIGHTBOX (GitHub Pages Assets) ----------------
+      const photoFiles = [
+        'IMG_4671.JPG', 'IMG_4672.JPG', 'IMG_4673.JPG', 'IMG_4674.JPG', 'IMG_4675.JPG',
+        'IMG_4676.JPG', 'IMG_4677.JPG', 'IMG_4678 2.JPG', 'IMG_4678.JPG', 'IMG_4679.JPG',
+        'IMG_4680.JPG', 'IMG_4681.JPG', 'IMG_4682.JPG', 'IMG_4683.JPG', 'IMG_4684.JPG',
+        'IMG_4685.JPG', 'IMG_4686.JPG', 'IMG_4687.JPG', 'IMG_4688.JPG', 'IMG_4689.JPG',
+        'IMG_4690.JPG', 'IMG_4691.JPG', 'IMG_4692.JPG', 'IMG_4693.JPG', 'IMG_4694.JPG',
+        'IMG_4695.JPG', 'IMG_4696.JPG', 'IMG_4697.JPG', 'IMG_4698.JPG', 'IMG_4699.JPG',
+        'IMG_4700.JPG', 'IMG_4701.JPG', 'IMG_4702.JPG', 'IMG_4703.JPG', 'IMG_4704.JPG',
+        'IMG_4705.JPG', 'IMG_4706.JPG', 'IMG_4707.JPG', 'IMG_4708.JPG', 'IMG_4709.JPG'
+      ];
+
+      const customMeta = {
+        'IMG_4683.JPG': { category: 'Agriculture', caption: 'Volunteers tending a community garden and sustainable agriculture plot.' },
+        'IMG_4689.JPG': { category: 'Community', caption: 'Warm moments of connection and dignity-centered care indoors.' },
+        'IMG_4691.JPG': { category: 'Institutions', caption: 'Children gathered together at a partner community facility.' },
+        'IMG_4694.JPG': { category: 'Community', caption: 'Engaging warmly with children during a community outreach visit.' },
+        'IMG_4697.JPG': { category: 'Community', caption: 'J Brown Foundation volunteers and children standing together in Kenya.' },
+        'IMG_4698.JPG': { category: 'Community', caption: 'Sharing laughter and support with children inside a partner facility.' },
+        'IMG_4699.JPG': { category: 'Community', caption: 'Building lasting relationships through compassion and community care.' },
+        'IMG_4701.JPG': { category: 'Institutions', caption: 'Delivering essential educational binders and school supplies.' },
+        'IMG_4705.JPG': { category: 'Relief', caption: 'Unloading food relief and essential supply boxes for distribution.' },
+        'IMG_4709.JPG': { category: 'Relief', caption: 'Volunteers and community members coordinating food sacks and supplies.' }
+      };
+
+      const defaultCategories = ['Community', 'Relief', 'Agriculture', 'Institutions'];
+
+      const galleryItems = photoFiles.map((file, i) => ({
+        src: GITHUB_BASE + encodeURIComponent(file),
+        category: customMeta[file] ? customMeta[file].category : defaultCategories[i % defaultCategories.length],
+        caption: customMeta[file]
+          ? customMeta[file].caption
+          : `Community outreach and impact across Kenya (${file}).`
+      }));
+
+      let currentFilteredItems = [...galleryItems];
+      let currentLightboxIdx = 0;
+
+      const galleryGrid = document.getElementById('gallery-grid');
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxCaption = document.getElementById('lightbox-caption');
+      const lightboxCategory = document.getElementById('lightbox-category');
+      const lightboxCounter = document.getElementById('lightbox-counter');
+      const lightboxClose = document.getElementById('lightbox-close');
+      const lightboxBackdrop = document.getElementById('lightbox-backdrop');
+      const lightboxPrev = document.getElementById('lightbox-prev');
+      const lightboxNext = document.getElementById('lightbox-next');
+
+      function updateLightboxView() {
+        const item = currentFilteredItems[currentLightboxIdx];
+        if (!item) return;
+        lightboxImg.src = item.src;
+        lightboxImg.alt = item.caption;
+        lightboxCaption.textContent = item.caption;
+        lightboxCategory.textContent = item.category;
+        lightboxCounter.textContent = `${currentLightboxIdx + 1} / ${currentFilteredItems.length}`;
+      }
+
+      function openLightbox(idx) {
+        currentLightboxIdx = idx;
+        updateLightboxView();
+        lightbox.classList.remove('hidden');
+        lightbox.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeLightbox() {
+        lightbox.classList.add('hidden');
+        lightbox.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      function showPrevImage() {
+        currentLightboxIdx = (currentLightboxIdx - 1 + currentFilteredItems.length) % currentFilteredItems.length;
+        updateLightboxView();
+      }
+
+      function showNextImage() {
+        currentLightboxIdx = (currentLightboxIdx + 1) % currentFilteredItems.length;
+        updateLightboxView();
+      }
+
+      if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+      if (lightboxBackdrop) lightboxBackdrop.addEventListener('click', closeLightbox);
+      if (lightboxPrev) lightboxPrev.addEventListener('click', showPrevImage);
+      if (lightboxNext) lightboxNext.addEventListener('click', showNextImage);
+
+      document.addEventListener('keydown', (e) => {
+        if (!lightbox || lightbox.classList.contains('hidden')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') showPrevImage();
+        if (e.key === 'ArrowRight') showNextImage();
+      });
+
+      function renderGallery(filter) {
+        if (!galleryGrid) return;
+        currentFilteredItems = filter === 'All'
+          ? [...galleryItems]
+          : galleryItems.filter((item) => item.category === filter);
+
+        galleryGrid.innerHTML = currentFilteredItems.map((item, idx) => `
+          <button type="button" data-gidx="${idx}"
+            class="group relative rounded-2xl overflow-hidden bg-sand border border-hairline aspect-[4/3] text-left cursor-pointer focus:outline-none">
+            <img
+              src="${item.src}"
+              alt="${item.caption}"
+              loading="lazy"
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+              onerror="this.onerror=null; this.src='https://placehold.co/800x600/EFECE4/2F4538?text=${encodeURIComponent(item.category)}';"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-charcoal/15 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+            <div class="absolute bottom-4 left-4 right-4 text-alabaster">
+              <span class="block text-[10px] uppercase tracking-editorial text-alabaster/75 mb-1">${item.category}</span>
+              <p class="font-serif text-lg leading-snug">${item.caption}</p>
+            </div>
+          </button>
+        `).join('');
+
+        galleryGrid.querySelectorAll('[data-gidx]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            openLightbox(Number(btn.getAttribute('data-gidx')));
+          });
+        });
+      }
+
+      renderGallery('All');
+
+      document.querySelectorAll('.gallery-filter-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+          document.querySelectorAll('.gallery-filter-btn').forEach((b) => {
+            const active = b === btn;
+            b.className = active
+              ? 'gallery-filter-btn px-5 py-2 rounded-full text-xs uppercase tracking-editorial bg-sage text-alabaster border border-sage transition-colors cursor-pointer'
+              : 'gallery-filter-btn px-5 py-2 rounded-full text-xs uppercase tracking-editorial bg-sand text-stone border border-hairline hover:border-clay hover:text-charcoal transition-colors cursor-pointer';
+          });
+          renderGallery(filter);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
